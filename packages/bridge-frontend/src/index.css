@@ -1,0 +1,87 @@
+/* Lumex — base styles */
+:root {
+  --navy:   #0D2B55;
+  --teal:   #0E6B55;
+  --teal-l: #C8EDE3;
+  --amber:  #8B5E0A;
+  --coral:  #993C1D;
+  --mid:    #2C5F8A;
+  --gray-h: #E8ECF0;
+  --text:   #111111;
+  --bg:     #F5F7FA;
+  --card-bg:#FFFFFF;
+  --radius: 10px;
+  --shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); }
+
+/* ── Shell ── */
+.app-shell { display: flex; flex-direction: column; min-height: 100vh; }
+
+.topbar {
+  background: var(--navy); color: white;
+  display: flex; align-items: center; gap: 24px;
+  padding: 0 32px; height: 56px;
+}
+.logo { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.5px; margin-right: auto; }
+.nav { display: flex; gap: 16px; }
+.nav a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.9rem; }
+.nav a.active { color: white; font-weight: 600; }
+.wallet-btn {
+  background: var(--teal); color: white; border: none;
+  padding: 6px 16px; border-radius: 6px; cursor: pointer; font-size: 0.85rem;
+}
+.main-content { padding: 32px; flex: 1; }
+
+/* ── Page ── */
+.page-title { font-size: 1.5rem; font-weight: 700; color: var(--navy); margin-bottom: 24px; }
+.placeholder { color: #888; font-style: italic; }
+
+/* ── Dashboard grid ── */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* ── Cards ── */
+.card {
+  background: var(--card-bg); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 24px;
+}
+.card h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--mid); margin-bottom: 12px; }
+
+/* ── Balance card ── */
+.balance-amount { font-size: 2rem; font-weight: 700; color: var(--navy); }
+.balance-hint { font-size: 0.78rem; color: #888; margin-top: 4px; }
+
+/* ── Stepper ── */
+.stepper { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.step { display: flex; align-items: center; gap: 10px; }
+.step-dot {
+  width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; font-weight: 700; flex-shrink: 0;
+  background: var(--gray-h); color: #888;
+}
+.step.done .step-dot  { background: var(--teal);  color: white; }
+.step.active .step-dot{ background: var(--mid);   color: white; }
+.step-label { font-size: 0.9rem; }
+.step.done .step-label { color: var(--teal); }
+.step.active .step-label { font-weight: 600; color: var(--navy); }
+.step.pending .step-label { color: #888; }
+
+/* ── ZK table ── */
+.zk-hint { font-size: 0.8rem; color: #555; margin-bottom: 12px; }
+.zk-table, .trades-table {
+  width: 100%; border-collapse: collapse; font-size: 0.82rem;
+}
+.zk-table th, .trades-table th {
+  text-align: left; padding: 6px 8px;
+  border-bottom: 1.5px solid var(--gray-h); color: var(--mid);
+}
+.zk-table td, .trades-table td { padding: 6px 8px; border-bottom: 1px solid var(--gray-h); }
+.empty-row { color: #aaa; font-style: italic; text-align: center; padding: 16px; }
