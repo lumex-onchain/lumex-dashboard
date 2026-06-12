@@ -21,7 +21,7 @@ React 18, Vite 5, TypeScript
 ## Getting Started
 
 ```bash
-git clone https://github.com/lumex-phantom/lumex-dashboard.git
+git clone https://github.com/lumex-onchain/lumex-dashboard.git
 cd lumex-dashboard/packages/bridge-frontend
 cp .env.example .env
 # Set VITE_API_BASE_URL=http://localhost:8080 for local lumex-platform
@@ -47,12 +47,12 @@ This repository uses [semantic versioning](https://semver.org/) (MAJOR.MINOR.PAT
 
 ## Related Repositories
 
-Part of the [lumex-phantom](https://github.com/lumex-phantom) organization:
+Part of the [lumex-onchain](https://github.com/lumex-onchain) organization:
 
-- [lumex-platform](https://github.com/lumex-phantom/lumex-platform) — Backend services
-- [lumex-contracts](https://github.com/lumex-phantom/lumex-contracts) — Soroban smart contracts
-- [lumex-dashboard](https://github.com/lumex-phantom/lumex-dashboard) — React frontend (this repo)
-- [lumex-sdk](https://github.com/lumex-phantom/lumex-sdk) — TypeScript client SDK
+- [lumex-platform](https://github.com/lumex-onchain/lumex-platform) — Backend services
+- [lumex-contracts](https://github.com/lumex-onchain/lumex-contracts) — Soroban smart contracts
+- [lumex-dashboard](https://github.com/lumex-onchain/lumex-dashboard) — React frontend (this repo)
+- [lumex-sdk](https://github.com/lumex-onchain/lumex-sdk) — TypeScript client SDK
 
 ## Contributing
 

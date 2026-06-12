@@ -4,11 +4,11 @@ Thanks for contributing to Lumex! This guide covers the React/Vite frontend.
 
 ## Wave Programme
 
-Issues labeled `wave:high`, `wave:medium`, `wave:trivial`, and `good-first-issue` are eligible for Stellar Wave Programme bounties. Find them on the [issues page](https://github.com/lumex-phantom/lumex-dashboard/issues).
+Issues labeled `wave:high`, `wave:medium`, `wave:trivial`, and `good-first-issue` are eligible for Stellar Wave Programme bounties. Find them on the [issues page](https://github.com/lumex-onchain/lumex-dashboard/issues).
 
 ## Development Setup
 
-1. Clone the repo: `git clone https://github.com/lumex-phantom/lumex-dashboard.git`
+1. Clone the repo: `git clone https://github.com/lumex-onchain/lumex-dashboard.git`
 2. `cd lumex-dashboard/packages/bridge-frontend`
 3. `npm install`
 4. Copy `.env.example` to `.env` and set `VITE_API_BASE_URL`

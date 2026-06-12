@@ -8,8 +8,8 @@
 
 ---
 
-[![Wave Issues](https://img.shields.io/badge/Wave%20Issues-4%20open-brightgreen?style=flat-square)](https://github.com/lumex-phantom/lumex/issues?q=label%3Apackage%3Afrontend+is%3Aopen)
-[![Wave Points](https://img.shields.io/badge/Wave%20Points-550%20available-gold?style=flat-square)](https://github.com/lumex-phantom/lumex/issues?q=label%3Apackage%3Afrontend)
+[![Wave Issues](https://img.shields.io/badge/Wave%20Issues-4%20open-brightgreen?style=flat-square)](https://github.com/lumex-onchain/lumex/issues?q=label%3Apackage%3Afrontend+is%3Aopen)
+[![Wave Points](https://img.shields.io/badge/Wave%20Points-550%20available-gold?style=flat-square)](https://github.com/lumex-onchain/lumex/issues?q=label%3Apackage%3Afrontend)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-3178C6?style=flat-square)](https://www.typescriptlang.org/)
@@ -180,10 +180,10 @@ The frontend reads no environment variables directly — all API calls proxy to 
 
 | # | Title | Complexity | Points |
 |---|---|---|---|
-| [#20](https://github.com/lumex-phantom/lumex/issues/20) | Implement SEP-24 deposit flow with Freighter wallet connect | 🟡 Medium | 150 pts |
-| [#21](https://github.com/lumex-phantom/lumex/issues/21) | Implement withdrawal request form | 🟡 Medium | 150 pts |
-| [#22](https://github.com/lumex-phantom/lumex/issues/22) | Build ZK settlement history and proof verification UI | 🟡 Medium | 150 pts |
-| [#23](https://github.com/lumex-phantom/lumex/issues/23) | Add corridor flag icons and local currency display | 🟢 Trivial | 100 pts |
+| [#20](https://github.com/lumex-onchain/lumex/issues/20) | Implement SEP-24 deposit flow with Freighter wallet connect | 🟡 Medium | 150 pts |
+| [#21](https://github.com/lumex-onchain/lumex/issues/21) | Implement withdrawal request form | 🟡 Medium | 150 pts |
+| [#22](https://github.com/lumex-onchain/lumex/issues/22) | Build ZK settlement history and proof verification UI | 🟡 Medium | 150 pts |
+| [#23](https://github.com/lumex-onchain/lumex/issues/23) | Add corridor flag icons and local currency display | 🟢 Trivial | 100 pts |
 
 **Recommended contributor profile:** React in language profile on the Drips Code Metrics scorecard; UI/UX open-source contributions; prior Stellar wallet integration (Freighter / Albedo / xBull) experience a bonus.
 
